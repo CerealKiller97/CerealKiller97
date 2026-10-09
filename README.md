@@ -5,8 +5,6 @@
 
 I’m an experienced Software Developer focused on building web applications and microservices. I prioritize clean, simple, and testable code that is easy to maintain and understand.  
 
-I actively contribute to open-source projects and support the open-source community. I’m also the proud owner of the BrosSquad organization.
-
 I actively contribute to open source projects and support the open source community.
  <br /> Proud member and owner of organization [BrosSquad](https://github.com/BrosSquad).
 
