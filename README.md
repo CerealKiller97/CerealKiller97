@@ -12,6 +12,7 @@ I actively contribute to open source projects and support the open source commun
 - ⛑️ Maintaining set of Go libraries for [NanoInteractive](https://github.com/nano-interactive)
 - 🧑‍💻 FON Hackathon 2021 Winner [relieveme](https://github.com/BrosSquad/relieveme)
 - 💼 [FastEndpoints](https://github.com/FastEndpoints) contributor
+- 💼 [Linkwarden](https://github.com/linkwarden) contributor
 - 🏗️ [GoFiber Boilerplate](https://github.com/BrosSquad/GoFiber-Boilerplate) creator and maintainer
 - 🏗️ [FastEndpoints.Template](https://github.com/BrosSquad/FastEndpoints.Template) creator and maintainer
 
