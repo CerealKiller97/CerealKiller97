@@ -3,7 +3,7 @@
 [<img src="https://www.shieldcn.dev/badge/Website-stefanbogdanovic.dev-181717.svg?logo=ri%3ALuLink&variant=default&size=sm&theme=slate&color=00e5ff&mode=dark" />](https://stefanbogdanovic.dev)
 [<img src="https://www.shieldcn.dev/badge/LinkedIn-%40bogdanovic--stefan-0A66C2.svg?logo=linkedin&variant=branded&size=sm&theme=slate" />](https://www.linkedin.com/in/bogdanovic-stefan)
 
-I’m an experienced Software Developer focused on building web applications and microservices. I prioritize clean, simple, and testable code that is easy to maintain and understand.  
+I’m an experienced Software Engineer focused on building web applications and microservices. I prioritize clean, simple, and testable code that is easy to maintain and understand.  
 
 I actively contribute to open source projects and support the open source community.
  <br /> Proud member and owner of organization [BrosSquad](https://github.com/BrosSquad).
