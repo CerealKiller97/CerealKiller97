@@ -71,7 +71,7 @@ src="https://icon.icepanel.io/Technology/png-shadow-512/Linux.png" />
 
 ### :memo: Latest articles
 <!-- BLOG-POST-LIST:START -->
-- [Why I Don&#39;t Use Bookmarks At All?](https://stefanbogdanovic.dev/blog/why-i-dont-use-bookmarks-at-all)
+- [Why I Built a CLI  Around Linkwarden?](https://stefanbogdanovic.dev/blog/why-i-built-a-cli-around-linkwarden)
 - [How I Use CQRS in My Go Projects](https://stefanbogdanovic.dev/blog/go-cqrs)
 - [Open Source Maintainer Playbook](https://stefanbogdanovic.dev/blog/open-source-playbook)
 - [SvelteKit + Tailwind for Developer Portfolios](https://stefanbogdanovic.dev/blog/sveltekit-portfolio)
